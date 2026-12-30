@@ -1,0 +1,7 @@
+{
+ "classifier":{"raw":446,"single":491,"rechecked":150,"cascade":512,"raw_auc":0.616694,"probe_auc":0.924145,"by_fold":[[88,89],[85,97],[113,119],[82,114],[78,93]]},
+ "review":[
+   {"first_batch":217,"extra":151,"skipped":232,"flips":0,"queue_replacements":0},
+   {"first_batch":217,"extra":151,"skipped":232,"flips":0,"queue_replacements":0}
+ ]
+}
