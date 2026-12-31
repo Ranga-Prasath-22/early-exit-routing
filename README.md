@@ -1,4 +1,4 @@
-# Banking Intent Classification & Early-Exit Routing
+# Certified Early Exit for Multi-View LLMs
 
 Reproducible CPU replay, Lean 4 certificate proof, and prompt-reconstruction checks for two independent experiments on 600 held-out [Banking77](https://github.com/PolyAI-LDN/task-specific-datasets/tree/master/banking_data) messages scored with `Mistral-7B-Instruct-v0.2`.
 
